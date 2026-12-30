@@ -1,4 +1,4 @@
-# Elemental Skills Lite
+![Elemental Skills Lite · Token counts by skill](cover.png)
 
 [中文](README.md) · [Worked example](example/) · [MIT](LICENSE)
 
@@ -9,6 +9,10 @@ Three Codex skills with compact English instructions, Chinese templates and Chin
 | design-principles | Resolve recurring tradeoffs using ranked rules | 1451 → 357 |
 | project-goals | Set baselines, targets and guardrails | 1382 → 359 |
 | empirical-research | Run the cheapest test that could disprove a proposal | 1737 → 482 |
+
+## Try the checker without installing
+
+[Download v1.0.0](https://github.com/Hespethorn/elemental-skills-lite/releases/tag/v1.0.0), extract it, then run `python demo.py` with Python 3.10+. No API key, model or external dependencies required. The first check passes. The second intentionally fails after a temporary copy cites an undefined goal, G999. The final line should start with `Demo passed`. Original files stay unchanged.
 
 ## Install
 
@@ -34,3 +38,4 @@ Run the [measurement commands](README.md#复现数据) with tiktoken 0.9.0. Enco
 ## Credits
 
 Inspired by [Lauren Tan](https://x.com/poteto/status/2137630422595231887). Independent adaptation of [Haobing Chu’s MIT implementation](https://github.com/frankchu91/elemental-agent-skills/tree/0f5c49a581be891b50426ff5b3d81a0001ae62b2). The checker and license are preserved. This edition rewrites the instructions, localizes templates and adds installation and measurement scripts.
+
